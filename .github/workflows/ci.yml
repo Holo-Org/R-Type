@@ -42,7 +42,7 @@ jobs:
 
       # jj and nushell pinned to the versions jj-ci was tested against, so
       # that a new release of either cannot change the build.
-      - uses: renman-ymd/jj-ci@v1
+      - uses: renman-ymd/jj-ci@v2
         with:
           jj-version: 0.45.1
           nu-version: 0.115.1
